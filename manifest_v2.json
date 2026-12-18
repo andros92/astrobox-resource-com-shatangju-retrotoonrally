@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.shatangju.retrotoonrally",
+    "restype": "quick_app",
+    "name": "乐一通赛车",
+    "description": "游戏免费。首次游玩需从网盘下载同名安卓同步器，在手机上解锁一次，之后即可离线游玩。作者可能从同步器下载中获得网盘佣金，用于持续维护和更新游戏。\n在路面横拖转向，松手回正。抢到道具后上划使用，进弯前下拉按住刹车，再反打出弯。\n首次使用请让小米运动健康在后台连接设备，腕上打开游戏，在同步器内申请权限并点「解锁游戏」。预览为游戏界面模拟渲染。",
+    "preview": [
+      "media/pro-right.png",
+      "media/0.png",
+      "media/pro-driver.png",
+      "media/pro-bend.png",
+      "media/pro-left.png",
+      "media/pro-shop.png",
+      "media/pro-result.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "乐一通赛车 安卓同步器下载（请先转存）",
+      "url": "https://pan.quark.cn/s/3ba5bced5160",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-手环9Pro-10Pro-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/乐一通赛车-手环9Pro-10Pro-1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
